@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grup Belajar Trading - Kontak</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">TradeStudy</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="learning.html">Pembelajaran</a></li>
+        <li><a href="quiz.html">Kuis</a></li>
+        <li><a href="about.html">Tentang Kami</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+      </ul>
+      <div class="nav-buttons">
+        <button id="loginBtn">Masuk</button>
+        <button id="registerBtn">Daftar</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h1>Kontak Kami</h1>
+      <form id="contactForm">
+        <label for="contactName">Nama:</label>
+        <input type="text" id="contactName" name="contactName" required />
+        <label for="contactEmail">Email:</label>
+        <input type="email" id="contactEmail" name="contactEmail" required />
+        <label for="contactMessage">Pesan:</label>
+        <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MKG CAPITAL GROUP. Semua hak dilindungi.</p>
+  </footer>
+
+  <!-- Login Popup -->
+  <div id="loginPopup" class="popup-overlay">
+    <div class="popup-content">
+      <span class="close-btn" id="closeLogin">&times;</span>
+      <h2>Masuk</h2>
+      <form id="loginForm">
+        <label for="loginEmail">Email:</label>
+        <input type="email" id="loginEmail" name="loginEmail" required />
+        <label for="loginPassword">Kata Sandi:</label>
+        <input type="password" id="loginPassword" name="loginPassword" required />
+        <button type="submit" class="btn-primary">Masuk</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Register Popup -->
+  <div id="registerPopup" class="popup-overlay">
+    <div class="popup-content">
+      <span class="close-btn" id="closeRegister">&times;</span>
+      <h2>Daftar</h2>
+      <form id="registerForm">
+        <label for="registerName">Nama:</label>
+        <input type="text" id="registerName" name="registerName" required />
+        <label for="registerEmail">Email:</label>
+        <input type="email" id="registerEmail" name="registerEmail" required />
+        <label for="registerPassword">Kata Sandi:</label>
+        <input type="password" id="registerPassword" name="registerPassword" required />
+        <button type="submit" class="btn-primary">Daftar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
